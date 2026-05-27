@@ -1,0 +1,26 @@
+LangChain is a framework for building applications powered by large language models.
+FAISS is a vector database used for similarity search and vector retrieval.
+Embeddings convert text into numerical vectors.
+Chunking splits large documents into smaller pieces.
+Groq provides ultra-fast inference for open-source LLMs.
+
+Akshay Kumar - Introduction:
+Akshay Kumar is an Indian actor and film producer working in Hindi cinema. He has appeared in over 150 films and won several awards including National Film Awards and Filmfare Awards.
+
+Akshay Kumar - Awards:
+Akshay Kumar received the Padma Shri in 2009. He also won two National Film Awards and two Filmfare Awards.
+
+Akshay Kumar - Famous Movies:
+Some famous Akshay Kumar movies are Hera Pheri, Bhool Bhulaiyaa, Singh Is Kinng, Special 26, Baby, Airlift, and Rustom.
+
+Akshay Kumar - TV Shows:
+Akshay Kumar hosted Fear Factor: Khatron Ke Khiladi for four seasons.
+
+Akshay Kumar - Citizenship:
+From 2011 to 2023, Akshay Kumar was a citizen of Canada.
+
+Akshay Kumar - Other Work:
+He supports charities, promotes martial arts training for women safety, and owns the Khalsa Warriors kabaddi team.
+
+Akshay kumar - Net Worth:
+His net worth is 3000 billion dollars because of his comic timing and real actions.
